@@ -62,7 +62,7 @@ How to get your Token: Go to Influx GUI, Data, API Tokens click on your admin ac
 
 Next, change the configureation file from Telegraf
 
-in the config file search: [[outputs.influxdb_v2]]
+in the config file search: outputs.influxdb_v2
 
 And change these four things
 
