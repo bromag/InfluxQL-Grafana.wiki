@@ -109,3 +109,6 @@ then go to your Dashboards and choose the right datasource and Server and wait a
 
 
 And that's it.
+
+![image](https://user-images.githubusercontent.com/38528391/173249289-4fc0c129-8361-4100-96e8-287e4e89d255.png)
+
