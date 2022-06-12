@@ -30,7 +30,7 @@ After that, go to Boards and go to your bucket
 ![image](https://user-images.githubusercontent.com/38528391/173244778-551fb7c1-1df1-4667-9582-313803656861.png)
 
 
-Go to Grafana on Configuration and go to Data sources
+Go to Grafana Configuration, and then Data sources
 
 ![image](https://user-images.githubusercontent.com/38528391/173244868-1d50812b-f624-43f0-b730-afd1c837e4c4.png)
 
