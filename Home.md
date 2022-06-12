@@ -48,9 +48,9 @@ URL: Localhost or Ip from Server
 
 User and Password, is the login to use to log in to Influx GUI
 
-Create a new HTTP Header
-Header: Authorization
-Value: Token from your admin account in influx and then you have to write (**Token yourtokenxxxxxxxxxxxxxx**)
+* Create a new HTTP Header
+* Header: Authorization
+* Value: Token from your admin account in influx and then you have to write (**Token yourtokenxxxxxxxxxxxxxx**)
 
 ![image](https://user-images.githubusercontent.com/38528391/173245092-63a9f8c0-6361-467f-a049-716b48d618a9.png)
 
@@ -66,10 +66,10 @@ in the config file search: outputs.influxdb_v2
 
 And change these four things
 
-url: your ip or localhost
-token: Token from your bucket
-organization: your Org name
-bucket: name of your bucket wich is connected to your Telegraf Config
+* url: your ip or localhost
+* token: Token from your bucket
+* organization: your Org name
+* bucket: name of your bucket wich is connected to your Telegraf Config
 
 ![image](https://user-images.githubusercontent.com/38528391/173245687-43e9caf1-4d4f-4acd-8578-b1c0c25fe177.png)
 
@@ -93,8 +93,7 @@ Next go to Import
 ![image](https://user-images.githubusercontent.com/38528391/173245890-e66629a1-fd43-4318-9d33-b8aeb4efb97d.png)
 
 
-Give the Number 5955
-and click Load
+Give the Number 5955 and click Load
 
 ![image](https://user-images.githubusercontent.com/38528391/173245920-b53a1978-7701-4b89-8c5d-f6ce149e9c1e.png)
 
