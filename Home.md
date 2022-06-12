@@ -22,7 +22,7 @@ Give Name and Description
 
 Test the Configuration and put both in to the CLI
 
-![image](https://user-images.githubusercontent.com/38528391/173244733-0981e429-1365-40e2-882c-aa09cd397aa8.png)
+![image](https://user-images.githubusercontent.com/38528391/173249083-8d05d0fd-3f7f-422d-9a97-d861c7dc70af.png)
 
 
 After that, go to Boards and go to your bucket
