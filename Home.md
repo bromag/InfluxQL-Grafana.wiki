@@ -98,7 +98,7 @@ Give the Number 5955 and click Load
 ![image](https://user-images.githubusercontent.com/38528391/173245920-b53a1978-7701-4b89-8c5d-f6ce149e9c1e.png)
 
 
-Give a Name and choose the write Data source
+Give a Name and choose the right Data source
 
 ![image](https://user-images.githubusercontent.com/38528391/173245947-9ed9f488-d393-40d2-96c7-33bfea67ce7c.png)
 
