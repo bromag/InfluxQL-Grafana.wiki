@@ -15,7 +15,7 @@ Here Take the System to Monitor, and choose the right Bucket.
 ![image](https://user-images.githubusercontent.com/38528391/173244675-b3a3c15d-0b0c-474f-97a6-1d85d5e94329.png)
 
 
-Configure Name and Description
+Give Name and Description
 
 ![image](https://user-images.githubusercontent.com/38528391/173244689-531064a2-ae3c-49a3-9c2f-a76eae8b7881.png)
 
